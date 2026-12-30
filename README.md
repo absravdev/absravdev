@@ -29,7 +29,7 @@ I run [Abstract Raven](https://abstractraven.com/en), my studio for custom tools
 </a>
 </p>
 
-**[Flockery](https://flockery.app)** turns a Discord server into a public website under the creator's brand, with a vertical reel, contests and bounties. It began as a commission for one YouTuber with around 250K subscribers. Today it is a multi-tenant SaaS: one codebase, several deployments, no forks.
+**[Flockery](https://flockery.app)** turns a Discord server into a public website under the creator's brand, with a vertical reel, contests and bounties. It began as a commission for one YouTuber, who now has 310K subscribers. Today it is a multi-tenant SaaS: one codebase, several deployments, no forks.
 
 `Node.js` `React` `discord.js` `Cloudflare` `PostgreSQL` `R2` `Railway`<br>
 [See it live](https://jimmycruck.com/reel) · [How it works](https://github.com/absravdev/discord-clip-portal)
