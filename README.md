@@ -34,18 +34,18 @@ I run [Abstract Raven](https://abstractraven.com/en), my studio for custom tools
 `Node.js` `React` `discord.js` `Cloudflare` `PostgreSQL` `R2` `Railway`<br>
 [See it live](https://jimmycruck.com/reel) · [How it works](https://github.com/absravdev/discord-clip-portal)
 
-## On the way
-
 <p>
-<a href="https://abstractraven.com/en/projects/mareva">
+<a href="https://marevarealestate.com/">
   <img src="docs/profile/work-mareva.webp" width="100%" alt="Mareva Mallorca: a property site that speaks 14 languages" />
 </a>
 </p>
 
-**[Mareva Mallorca](https://abstractraven.com/en/projects/mareva)** is a custom website for an estate agency, delivered and under review before launch. The agent writes in Spanish and the site translates on save, right-to-left Arabic included. Every enquiry gets an instant reply in the visitor's own language.
+**[Mareva Mallorca](https://marevarealestate.com/)** is a custom website for an estate agency. The agent writes in Spanish and the site translates on save, right-to-left Arabic included. Every enquiry gets an instant reply in the visitor's own language.
 
 `Astro` `Cloudflare Workers` `PostgreSQL` `R2` `Gemini` `MapLibre`<br>
-[Case study](https://abstractraven.com/en/projects/mareva)
+[See it live](https://marevarealestate.com/) · [Case study](https://abstractraven.com/en/projects/mareva)
+
+## On the way
 
 <p>
 <img src="docs/profile/work-aptibus.webp" width="100%" alt="Aptibus: course paperwork, filled in the browser" />
