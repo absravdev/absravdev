@@ -61,11 +61,11 @@ This is where I come from. The code is published as I left it, and each README e
 
 <p>
   <a href="https://github.com/absravdev/Aeternum"><img src="docs/profile/game-aeternum.svg" width="49%" alt="Aeternum: 15-level space shooter with an online leaderboard and host-authoritative co-op. Lua, LÖVE2D, ENet, Node.js." /></a>
-  <a href="https://github.com/absravdev/game-engine-journey"><img src="docs/profile/game-game-engine-journey.svg" width="49%" alt="Game Engine Journey: my public path into engine programming. C++20." /></a>
   <a href="https://github.com/absravdev/mini-game-engine"><img src="docs/profile/game-mini-game-engine.svg" width="49%" alt="Mini Game Engine: console engine running three games through one shared interface. C++, Win32." /></a>
   <a href="https://github.com/absravdev/tiktok-live-arena"><img src="docs/profile/game-tiktok-live-arena.svg" width="49%" alt="TikTok Live Arena: viewers of a live stream race and vote the power-ups. C#, Unity." /></a>
   <a href="https://github.com/absravdev/block-puzzle-unity"><img src="docs/profile/game-block-puzzle-unity.svg" width="49%" alt="Block Puzzle: mobile puzzle with touch input, ads and a signed Android build. C#, Unity." /></a>
   <a href="https://github.com/absravdev/pos-trainer-lua"><img src="docs/profile/game-pos-trainer-lua.svg" width="49%" alt="TPV Learner: point-of-sale simulator to train new restaurant staff. Lua, LÖVE2D." /></a>
+  <a href="https://github.com/absravdev/game-engine-journey"><img src="docs/profile/game-game-engine-journey.svg" width="49%" alt="Game Engine Journey: my public path into engine programming. C++20." /></a>
 </p>
 
 ## Now
