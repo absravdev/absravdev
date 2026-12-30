@@ -1,186 +1,83 @@
-<div align="center">
+<p>
+<a href="https://enric.abstractraven.com/en">
+  <img src="docs/profile/header.svg" width="100%" alt="Enric Guinovart. Full-stack developer with a game development background." />
+</a>
+</p>
 
-# AbstractRaven
+I design, build and run internal tools and web platforms that people use every day. I come from game design and programming, so I care as much about what you see as about what holds it all together underneath.
 
-Game developer · engine programming · full-stack · open to work
+I run [Abstract Raven](https://abstractraven.com/en), my studio for custom tools and websites, from La Garriga, Barcelona. I am available part-time, and flexible depending on the project.
 
-[abstractraven.com](https://abstractraven.com/) · [itch.io](https://absrav.itch.io) · [absrav@flockery.app](mailto:absrav@flockery.app)
+**[Read my CV](https://enric.abstractraven.com/en)** · [LinkedIn](https://www.linkedin.com/in/enric-guinovart-307145447/) · [itch.io](https://absrav.itch.io) · [enric@abstractraven.com](mailto:enric@abstractraven.com)
 
-</div>
+## In production
 
----
+<p>
+<a href="https://github.com/absravdev/sfp-tool-showcase">
+  <img src="docs/profile/work-sfp-tool.webp" width="100%" alt="SFP Tool: more than 700 official documents generated in its first 64 days" />
+</a>
+</p>
 
-## About
+**[SFP Tool](https://github.com/absravdev/sfp-tool-showcase)** automates the official paperwork of subsidised courses at a vocational training centre. I proposed it while working there in administration, then designed and built all of it. The application form fills itself in from the student's employment record, and nothing the AI reads is accepted until another document confirms it. More than 950 automated tests protect it.
 
-I build games and the systems that keep them running: gameplay in Unity and LÖVE2D, engine internals in C++, and production backends for the web. Right now I split my time between engine programming and operating a SaaS I built end to end.
+`TypeScript` `Cloudflare Workers` `PostgreSQL` `R2` `pdf-lib` `Gemini`<br>
+[How it works](https://github.com/absravdev/sfp-tool-showcase) · [Case study](https://abstractraven.com/en/projects/study-fp)
 
-- Digging into engine internals in C++
-- Extending and shipping my own games
-- Building and running [Flockery](https://flockery.app), a multi-tenant SaaS for creator communities
+<p>
+<a href="https://flockery.app">
+  <img src="docs/profile/work-flockery.webp" width="100%" alt="Flockery: from a Discord reaction to a published clip" />
+</a>
+</p>
 
-**Game Design & Production**: all coursework done, only the final thesis left, so I'm available full time from day one. Open to game, engine and backend roles.
+**[Flockery](https://flockery.app)** turns a Discord server into a public website under the creator's brand, with a vertical reel, contests and bounties. It began as a commission for one YouTuber with around 250K subscribers. Today it is a multi-tenant SaaS: one codebase, several deployments, no forks.
 
-## Projects
+`Node.js` `React` `discord.js` `Cloudflare` `PostgreSQL` `R2` `Railway`<br>
+[See it live](https://jimmycruck.com/reel) · [How it works](https://github.com/absravdev/discord-clip-portal)
 
-<table>
-<tr>
-<td width="40%" align="center">
-  <a href="https://github.com/absravdev/sfp-tool-showcase">
-    <img src="docs/screenshot_sfptool.png" width="100%" alt="SFP Tool" />
-  </a>
-</td>
-<td width="60%" valign="top">
+## On the way
 
-### [SFP Tool](https://github.com/absravdev/sfp-tool-showcase)
+<p>
+<a href="https://abstractraven.com/en/projects/mareva">
+  <img src="docs/profile/work-mareva.webp" width="100%" alt="Mareva Mallorca: a property site that speaks 14 languages" />
+</a>
+</p>
 
-An internal suite that automates the paperwork of subsidised vocational training courses: it reads employment records in the browser, fills official PDF forms that stay editable, generates teaching plans from official specs with human-reviewed AI, and runs courses, grades and a management dashboard with server-enforced roles. Proposed and built on my own initiative while working in administration; used daily by the training centre's staff. Source private.
+**[Mareva Mallorca](https://abstractraven.com/en/projects/mareva)** is a custom website for an estate agency, delivered and under review before launch. The agent writes in Spanish and the site translates on save, right-to-left Arabic included. Every enquiry gets an instant reply in the visitor's own language.
 
-`TypeScript` `Cloudflare Workers` `Neon` `R2` `Cloudflare Access` `pdf-lib` `Gemini`
+`Astro` `Cloudflare Workers` `PostgreSQL` `R2` `Gemini` `MapLibre`<br>
+[Case study](https://abstractraven.com/en/projects/mareva)
 
-[Case study](https://github.com/absravdev/sfp-tool-showcase)
+<p>
+<img src="docs/profile/work-aptibus.webp" width="100%" alt="Aptibus: course paperwork, filled in the browser" />
+</p>
 
-</td>
-</tr>
-</table>
+**Aptibus** is an internal tool for a training centre, built on my studio's own template. The prototype was deployed in December 2026. It fills in the official application form from the student's employment record or a pasted message, reads the company details off a payslip with AI, and turns out course calendars and schedules in PDF and Word.
 
-<table>
-<tr>
-<td width="40%" align="center">
-  <a href="https://flockery.app/">
-    <img src="docs/screenshot_portal.png" width="100%" alt="Flockery" />
-  </a>
-</td>
-<td width="60%" valign="top">
+`Astro` `Cloudflare Workers` `D1` `Cloudflare Access` `pdf-lib` `Claude`
 
-### [Flockery](https://flockery.app/)
+## Games and engines
 
-A managed community platform on top of Discord for content creators, built end to end and run as a multi-tenant SaaS: one codebase, N deployments, zero forks. Creators react to a clip in Discord and it lands on their site instantly; fans log in with Discord to like, rate and compete in a TikTok-style reel with activatable modules (contests, bounties, clip of the week). A React panel drives branding, modules, moderation, stats and email campaigns, all as per-deployment configuration.
+This is where I come from. The code is published as I left it, and each README explains what I would do differently today.
 
-Live in production for a ~250K-subscriber YouTuber. Source private.
+<p>
+  <a href="https://github.com/absravdev/Aeternum"><img src="docs/profile/game-aeternum.svg" width="49%" alt="Aeternum: 15-level space shooter with an online leaderboard and host-authoritative co-op. Lua, LÖVE2D, ENet, Node.js." /></a>
+  <a href="https://github.com/absravdev/game-engine-journey"><img src="docs/profile/game-game-engine-journey.svg" width="49%" alt="Game Engine Journey: my public path into engine programming. C++20." /></a>
+  <a href="https://github.com/absravdev/mini-game-engine"><img src="docs/profile/game-mini-game-engine.svg" width="49%" alt="Mini Game Engine: console engine running three games through one shared interface. C++, Win32." /></a>
+  <a href="https://github.com/absravdev/tiktok-live-arena"><img src="docs/profile/game-tiktok-live-arena.svg" width="49%" alt="TikTok Live Arena: viewers of a live stream race and vote the power-ups. C#, Unity." /></a>
+  <a href="https://github.com/absravdev/block-puzzle-unity"><img src="docs/profile/game-block-puzzle-unity.svg" width="49%" alt="Block Puzzle: mobile puzzle with touch input, ads and a signed Android build. C#, Unity." /></a>
+  <a href="https://github.com/absravdev/pos-trainer-lua"><img src="docs/profile/game-pos-trainer-lua.svg" width="49%" alt="TPV Learner: point-of-sale simulator to train new restaurant staff. Lua, LÖVE2D." /></a>
+</p>
 
-`Node.js` `React` `PostgreSQL` `Discord OAuth2` `Cloudflare` `Railway` `Neon` `R2` `Resend`
+## Now
 
-[Website](https://flockery.app/) · [Live deployment](https://jimmycruck.com/reel) · [Case study](https://github.com/absravdev/discord-clip-portal)
-
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td width="40%" align="center">
-  <a href="https://github.com/absravdev/Aeternum">
-    <img src="docs/screenshot_aeternum.png" width="100%" alt="Aeternum" />
-  </a>
-</td>
-<td width="60%" valign="top">
-
-### [Aeternum](https://github.com/absravdev/Aeternum)
-
-Top-down shooter with 15 levels across 5 planets, 6 enemy types and a tiered upgrade shop. My first complete shipped game, originally built in 2-3 weeks while learning to program.
-
-Later extended with a global online leaderboard (Node.js + Express API on Render, PostgreSQL on Neon, automatic retries and offline caching on the client) and a 2-player LAN co-op mode built on a host-authoritative model over ENet: the host runs the full simulation while the client sends input and renders snapshots, making desync impossible by design.
-
-`Lua` `LÖVE2D` `ENet` `Node.js` `Express` `PostgreSQL` `Render` `Neon`
-
-[Code](https://github.com/absravdev/Aeternum) · [Demo video](https://youtu.be/rTFi5HzEdAk)
-
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td width="40%" align="center">
-  <a href="https://github.com/absravdev/Mini-Game-Engine">
-    <img src="docs/screenshot_minigameengine.png" width="100%" alt="Mini Game Engine" />
-  </a>
-</td>
-<td width="60%" valign="top">
-
-### [Mini Game Engine](https://github.com/absravdev/Mini-Game-Engine)
-
-A small reusable C++ console engine with three games plugged in through a shared `IGame` interface. Frame-buffered rendering, fixed-timestep loop, input edge detection. The engine matters more to me than the games.
-
-`C++` `Win32` `tinyxml2`
-
-[Code](https://github.com/absravdev/Mini-Game-Engine)
-
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td width="40%" align="center">
-  <a href="https://github.com/absravdev/pos-trainer-lua">
-    <img src="docs/screenshot_postrainerlua.png" width="100%" alt="TPV Learner" />
-  </a>
-</td>
-<td width="60%" valign="top">
-
-### [TPV Learner](https://github.com/absravdev/pos-trainer-lua)
-
-A POS training simulator written while working as a waiter, so new staff could practise finding products without holding up service. A real workplace problem solved with code.
-
-`Lua` `LÖVE2D`
-
-[Code](https://github.com/absravdev/pos-trainer-lua)
-
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td width="40%" align="center">
-  <a href="https://github.com/absravdev/block-puzzle-unity">
-    <img src="docs/screenshot_blockpuzzleunity.png" width="45%" alt="Block Puzzle" />
-  </a>
-</td>
-<td width="60%" valign="top">
-
-### [Block Puzzle](https://github.com/absravdev/block-puzzle-unity)
-
-A block puzzle game built in Unity, inspired by classic tile-fitting puzzles. Drag and drop shaped blocks onto a grid, clear full rows and columns, and chain combos for higher scores.
-
-`C#` `Unity`
-
-[Code](https://github.com/absravdev/block-puzzle-unity)
-
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td width="40%" align="center">
-  <a href="https://github.com/absravdev/tiktok-live-arena">
-    <img src="docs/screenshot_tiktoklivearena.png" width="45%" alt="TikTok Live Arena" />
-  </a>
-</td>
-<td width="60%" valign="top">
-
-### [TikTok Live Arena](https://github.com/absravdev/tiktok-live-arena)
-
-Interactive Unity game wired to TikTok Live, where viewers become the players: the top gift senders take the three racer slots and the chat votes power-ups in real time. An experiment from when interactive streams were peaking.
-
-`C#` `Unity` `TikTok Live API`
-
-[Code](https://github.com/absravdev/tiktok-live-arena)
-
-</td>
-</tr>
-</table>
-
-> Every project README documents what I'd do differently today. Identifying the gap between what I built and what I'd build now is the actual skill that matters.
+I'm writing my bachelor's thesis in Video Game Design and Production. It measures how far a Cloudflare Durable Object can go as the authoritative server of a real-time multiplayer game, and what that costs compared with a VPS. The code and data will be published here after the defence, in June 2027.
 
 ## Stack
 
-|  |  |
+| | |
 | :-- | :-- |
-| **Languages** | C# · C++ · Lua · JavaScript |
-| **Engines** | Unity · Unreal Engine · LÖVE2D |
-| **Web & backend** | Node.js · React · Express · PostgreSQL · Cloudflare · Railway · Neon |
-| **Art & design** | 3ds Max · Mudbox · Substance · Photoshop · Illustrator |
-| **Tools** | Git · Visual Studio · VS Code · Notion · Trello |
+| **Languages** | TypeScript, JavaScript, C#, C++, Lua, SQL |
+| **Web and backend** | Astro, React, Node.js, Cloudflare Workers, Durable Objects, D1, R2, PostgreSQL |
+| **Games** | Unity, Unreal Engine, LÖVE2D, networking with ENet |
+| **Applied AI** | Document data extraction with Gemini and cross-checking |
+| **Craft** | Automated testing, continuous deployment, QA |
