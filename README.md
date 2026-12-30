@@ -21,7 +21,7 @@ I run [Abstract Raven](https://abstractraven.com/en), my studio for custom tools
 **[SFP Tool](https://github.com/absravdev/sfp-tool-showcase)** automates the official paperwork of subsidised courses at a vocational training centre. I proposed it while working there in administration, then designed and built all of it. The application form fills itself in from the student's employment record, and nothing the AI reads is accepted until another document confirms it. More than 950 automated tests protect it.
 
 `TypeScript` `Cloudflare Workers` `PostgreSQL` `R2` `pdf-lib` `Gemini`<br>
-[How it works](https://github.com/absravdev/sfp-tool-showcase) · [Case study](https://abstractraven.com/en/projects/study-fp)
+[How it works](https://github.com/absravdev/sfp-tool-showcase)
 
 <p>
 <a href="https://flockery.app">
